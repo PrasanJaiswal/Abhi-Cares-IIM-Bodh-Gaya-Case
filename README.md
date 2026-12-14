@@ -4,7 +4,6 @@ How can a home services platform keep skilled providers engaged and give custome
 
 Our team, Wisdom Riders, explored this question for AbhiCares in Darbhanga, Bihar, during ENCASED 1.0. After the competition, I took the project further. I used a hypothetical dataset to study how provider training, booking outcomes and service categories relate to business performance, and then built an Excel dashboard to track these metrics across eight cities in Bihar.
 
-**Quick links:** [Excel dashboard](#) | [Case presentation](#) | [Original brief](#)
 
 > **Data note:** The Excel study uses synthetic data for 2025. All figures below describe the simulated marketplace. Actual AbhiCares performance and the impact of our proposals remain unmeasured.
 
